@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="217.38849mm"
+   height="134.85617mm"
+   viewBox="0 0 217.38848 134.85617"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="ArrowWideRounded"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:round"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path2" />
+    </marker>
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-350.81463,-481.96542)">
+    <rect
+       x="351.03146"
+       y="482.18225"
+       width="216.95482"
+       height="134.4225"
+       stroke="#042433"
+       stroke-width="0.433669"
+       stroke-miterlimit="8"
+       fill="#156082"
+       id="rect79" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="9.78958px"
+       id="text80"
+       x="352.90317"
+       y="491.32266"
+       style="stroke-width:0.264583">m</text>
+    <rect
+       x="358.01712"
+       y="492.29816"
+       width="202.98358"
+       height="118.48208"
+       stroke="#042433"
+       stroke-width="0.430172"
+       stroke-miterlimit="8"
+       fill="#c1e5f5"
+       id="rect80" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="8.46667px"
+       id="text81"
+       x="363.50967"
+       y="502.24368"
+       style="stroke-width:0.264583">fs</text>
+    <rect
+       x="384.91202"
+       y="496.71912"
+       width="52.090481"
+       height="10.013924"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#83cbeb"
+       id="rect81" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="7.14375px"
+       id="text83"
+       x="387.33719"
+       y="503.59827"
+       style="stroke-width:0.264583">properties</text>
+    <path
+       d="m 390.51987,551.54856 h 33.10852 l 30.19047,0.094"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path44"
+       style="stroke:#2171b5;stroke-width:1.17228;stroke-opacity:1;marker-mid:url(#ArrowWideRounded)" />
+    <g
+       id="g47"
+       transform="matrix(0.87511192,0,0,0.87466314,322.90396,269.37389)"
+       style="stroke-width:1.33992">
+      <rect
+         x="128"
+         y="301.55884"
+         width="49.099998"
+         height="47"
+         fill="none"
+         stroke="none"
+         pointer-events="all"
+         id="rect44"
+         style="stroke-width:1.33992" />
+      <path
+         d="m 136.42,339.43882 -8.42,9.12 h 42.09 l -8.42,-9.12"
+         fill="none"
+         stroke="#000000"
+         stroke-miterlimit="10"
+         pointer-events="all"
+         id="path45"
+         style="stroke-width:1.33992" />
+      <path
+         d="m 128.42,319.09882 c 1.7,-10.08 10.4,-17.48 20.62,-17.54 h 28.06 v 7.015 7.015 H 169 c 2.67,7.5 0.88,15.87 -4.62,21.63 -5.51,5.75 -13.8,7.9 -21.41,5.55 -7.61,-2.35 -13.24,-8.8 -14.55,-16.66"
+         fill="none"
+         stroke="#000000"
+         stroke-miterlimit="10"
+         pointer-events="all"
+         id="path46"
+         style="stroke-width:1.33992;stroke-dasharray:none" />
+      <path
+         d="m 143.01,319.09882 c 1.59,-2.75 4.82,-4.09 7.89,-3.27 3.07,0.82 5.2,3.6 5.2,6.77 0,3.18 -2.13,5.96 -5.2,6.78 -3.07,0.82 -6.3,-0.52 -7.89,-3.27"
+         fill="none"
+         stroke="#000000"
+         stroke-miterlimit="10"
+         pointer-events="all"
+         id="path47"
+         style="stroke-width:1.33992" />
+    </g>
+    <path
+       d="m 477.88624,539.27205 h 30.48407 l 27.79734,0.0939"
+       fill="none"
+       stroke="#000000"
+       stroke-miterlimit="10"
+       pointer-events="stroke"
+       id="path48"
+       style="stroke:#2171b5;stroke-width:1.17228;stroke-opacity:1;marker-mid:url(#ArrowWideRounded)" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="12.1853px"
+       id="text50"
+       x="399.46478"
+       y="543.66681"
+       style="font-size:11.2889px;fill:#000000;stroke-width:0.580253">inlet</text>
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text51"
+       x="484.04156"
+       y="532.50146"
+       style="font-size:11.2889px;fill:#000000;stroke-width:0.264583">outlet</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="7.14375px"
+       id="text84"
+       x="437.63916"
+       y="593.16022"
+       style="font-size:14.1111px;stroke-width:0.264583">pump</text>
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.922998;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:1.846, 1.846;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 437.0025,502.16122 20.84197,0.16928 v 30.80578"
+       id="path88" />
+  </g>
+</svg>
