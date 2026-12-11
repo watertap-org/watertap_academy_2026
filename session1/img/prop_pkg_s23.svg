@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="217.38849mm"
+   height="134.85617mm"
+   viewBox="0 0 217.38848 134.85617"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-593.26479,-426.12524)">
+    <rect
+       x="593.48163"
+       y="426.34207"
+       width="216.95482"
+       height="134.4225"
+       stroke="#042433"
+       stroke-width="0.433669"
+       stroke-miterlimit="8"
+       fill="#156082"
+       id="rect54" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="9.78958px"
+       id="text55"
+       x="595.35333"
+       y="435.48248"
+       style="stroke-width:0.264583">m</text>
+    <rect
+       x="600.46729"
+       y="436.45798"
+       width="202.98358"
+       height="118.48208"
+       stroke="#042433"
+       stroke-width="0.430172"
+       stroke-miterlimit="8"
+       fill="#c1e5f5"
+       id="rect56" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="8.46667px"
+       id="text57"
+       x="605.95984"
+       y="446.4035"
+       style="stroke-width:0.264583">fs</text>
+    <rect
+       x="627.36218"
+       y="440.87894"
+       width="52.090481"
+       height="10.013924"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#83cbeb"
+       id="rect57" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="7.14375px"
+       id="text58"
+       x="629.78735"
+       y="447.75809"
+       style="stroke-width:0.264583">properties</text>
+  </g>
+</svg>

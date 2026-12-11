@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="217.38849mm"
+   height="134.85617mm"
+   viewBox="0 0 217.38848 134.85617"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="ColoredDot-5"
+       refX="0"
+       refY="0"
+       orient="auto"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.45)"
+         style="fill:context-fill;fill-rule:evenodd;stroke:context-stroke;stroke-width:2"
+         d="M 5,0 C 5,2.76 2.76,5 0,5 -2.76,5 -5,2.76 -5,0 c 0,-2.76 2.3,-5 5,-5 2.76,0 5,2.24 5,5 z"
+         id="path20-1" />
+    </marker>
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-330.17376,-138.37849)">
+    <rect
+       x="330.39059"
+       y="138.59532"
+       width="216.95482"
+       height="134.4225"
+       stroke="#042433"
+       stroke-width="0.433669"
+       stroke-miterlimit="8"
+       fill="#156082"
+       id="rect6" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="9.78958px"
+       id="text20"
+       x="332.26227"
+       y="147.73573"
+       style="stroke-width:0.264583">m</text>
+    <rect
+       x="337.37622"
+       y="148.71123"
+       width="202.98358"
+       height="118.48208"
+       stroke="#042433"
+       stroke-width="0.430172"
+       stroke-miterlimit="8"
+       fill="#c1e5f5"
+       id="rect20" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="8.46667px"
+       id="text21"
+       x="342.8688"
+       y="158.65674"
+       style="stroke-width:0.264583">fs</text>
+    <rect
+       x="364.27112"
+       y="153.13217"
+       width="52.090481"
+       height="10.013924"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#83cbeb"
+       id="rect21" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="7.14375px"
+       id="text22"
+       x="366.69629"
+       y="160.01134"
+       style="stroke-width:0.264583">properties</text>
+    <rect
+       x="364.62534"
+       y="166.57411"
+       width="144.99167"
+       height="94.476372"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#83cbeb"
+       id="rect22" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="7.14375px"
+       id="text23"
+       x="367.09418"
+       y="173.24138"
+       style="stroke-width:0.264583">pump</text>
+    <rect
+       x="370.18158"
+       y="188.55466"
+       width="133.87917"
+       height="68.527084"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#46b1e1"
+       id="rect23" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="7.14375px"
+       id="text24"
+       x="371.96381"
+       y="195.43382"
+       style="stroke-width:0.264583">control_volume</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text25"
+       x="396.13986"
+       y="178.53305"
+       style="stroke-width:0.264583">deltaP</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text26"
+       x="396.13986"
+       y="185.41222"
+       style="stroke-width:0.264583">ratioP</text>
+    <rect
+       x="375.47324"
+       y="199.13799"
+       width="57.414581"
+       height="53.974998"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#156082"
+       id="rect26" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text27"
+       x="377.49573"
+       y="204.69424"
+       style="stroke-width:0.264583">properties_in</text>
+    <rect
+       x="442.14825"
+       y="199.13799"
+       width="57.414581"
+       height="53.974998"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#156082"
+       id="rect27" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text28"
+       x="444.66919"
+       y="204.69424"
+       style="stroke-width:0.264583">properties_out</text>
+    <rect
+       x="379.44199"
+       y="206.8109"
+       width="50.799999"
+       height="40.216667"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#dceaf7"
+       id="rect28" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="4.23333px"
+       id="text29"
+       x="381.18192"
+       y="231.68173"
+       style="stroke-width:0.264583">flow_mass_phase_comp</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="4.23333px"
+       id="text30"
+       x="381.18192"
+       y="236.70882"
+       style="stroke-width:0.264583">pressure</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="4.23333px"
+       id="text31"
+       x="381.18192"
+       y="241.7359"
+       style="stroke-width:0.264583">temperature</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="4.23333px"
+       id="text32"
+       x="381.18192"
+       y="212.36716"
+       style="stroke-width:0.264583">[0.0]</text>
+    <rect
+       x="445.58783"
+       y="206.8109"
+       width="51.064583"
+       height="40.216667"
+       stroke="#042433"
+       stroke-width="0.529167"
+       stroke-miterlimit="8"
+       fill="#dceaf7"
+       id="rect32" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="4.23333px"
+       id="text33"
+       x="447.51239"
+       y="231.68173"
+       style="stroke-width:0.264583">flow_mass_phase_comp</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="4.23333px"
+       id="text34"
+       x="447.51239"
+       y="236.70882"
+       style="stroke-width:0.264583">pressure</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="4.23333px"
+       id="text35"
+       x="447.51239"
+       y="241.7359"
+       style="stroke-width:0.264583">temperature</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="4.23333px"
+       id="text36"
+       x="446.89832"
+       y="212.36716"
+       style="stroke-width:0.264583">[0.0]</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text41"
+       x="437.10318"
+       y="178.53305"
+       style="stroke-width:0.264583">work_fluid</text>
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text42"
+       x="437.10318"
+       y="185.41222"
+       style="stroke-width:0.264583">efficiency_pump</text>
+    <path
+       style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.705556;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;marker-start:url(#ColoredDot-5)"
+       d="m 355.31435,213.21465 h 20.3617"
+       id="path42" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.705556;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;marker-start:url(#ColoredDot-5)"
+       d="m 519.92454,213.21465 h -20.3617"
+       id="path43" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text43"
+       x="347.76743"
+       y="207.71518"
+       style="fill:#000000;stroke-width:0.264583">inlet</text>
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="5.55625px"
+       id="text44"
+       x="511.35214"
+       y="207.71518"
+       style="fill:#000000;stroke-width:0.264583">outlet</text>
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.922999;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:1.846, 1.846;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 416.36159,158.13913 20.84197,0.0461 v 8.38886"
+       id="path50" />
+  </g>
+</svg>

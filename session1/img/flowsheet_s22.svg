@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="217.38849mm"
+   height="134.85617mm"
+   viewBox="0 0 217.38848 134.85617"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-593.26485,-284.82015)">
+    <rect
+       x="593.48169"
+       y="285.03699"
+       width="216.95482"
+       height="134.4225"
+       stroke="#042433"
+       stroke-width="0.433669"
+       stroke-miterlimit="8"
+       fill="#156082"
+       id="rect52" />
+    <text
+       fill="#ffffff"
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="9.78958px"
+       id="text53"
+       x="595.35339"
+       y="294.1774"
+       style="stroke-width:0.264583">m</text>
+    <rect
+       x="600.46729"
+       y="295.15289"
+       width="202.98358"
+       height="118.48208"
+       stroke="#042433"
+       stroke-width="0.430172"
+       stroke-miterlimit="8"
+       fill="#c1e5f5"
+       id="rect53" />
+    <text
+       font-family="Consolas, Consolas_MSFontService, sans-serif"
+       font-weight="400"
+       font-size="8.46667px"
+       id="text54"
+       x="605.9599"
+       y="305.09839"
+       style="stroke-width:0.264583">fs</text>
+  </g>
+</svg>
