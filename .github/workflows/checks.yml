@@ -88,9 +88,9 @@ jobs:
           echo '::endgroup::'
 
           echo '::group::Installing WaterTAP & Reaktoro-PSE'
-          conda install --yes -n watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 watertap=1.8 jupyterlab ipywidgets
+          conda install --yes -n watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 jupyterlab ipywidgets
           conda activate watertap-academy
-          pip install "watertap[testing]"
+          pip install "watertap[testing]==1.9.0rc0"
           echo '::endgroup::'
 
           echo '::group::Output of "idaes get-extensions" command'
