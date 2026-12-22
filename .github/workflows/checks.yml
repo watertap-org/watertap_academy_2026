@@ -88,7 +88,7 @@ jobs:
           echo '::endgroup::'
 
           echo '::group::Installing WaterTAP & Reaktoro-PSE'
-          conda install --yes -n watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 jupyterlab ipywidgets
+          conda install --yes -n watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 reaktoro=2.13.0 jupyterlab ipywidgets
           conda activate watertap-academy
           pip install "watertap[testing]==1.9.0rc0"
           echo '::endgroup::'
